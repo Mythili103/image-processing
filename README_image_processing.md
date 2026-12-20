@@ -71,4 +71,4 @@ Sliders for settings, more operations (resize, rotate, thresholding), face detec
 
 ## Author
 
-Kalaiyarasu, B.Tech AI & Data Science (First Year), KIT, Coimbatore.
+Mythili, B.Tech AI & Data Science (First Year), KIT, Coimbatore.
